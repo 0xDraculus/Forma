@@ -1,4 +1,4 @@
-# Forma Home
+# Forma Home · Desktop and mobile setup
 
 Keep your original **Forma.html** and backup. This folder adds a companion app, an expanded exercise library and a local sync bridge. The desktop launcher loads an unchanged copy of your original page and adds the library and Home network controls while it runs.
 
@@ -8,7 +8,7 @@ Keep your original **Forma.html** and backup. This folder adds a companion app, 
 
 ## Gym 100
 
-On Windows, double-click **Open Forma.cmd** for desktop-only use. Open **Sports → Exercise library → Gym 100**. Search the 100 additions by English or Arabic name, for example **Bulgarian split squat** or **سكوات بلغاري**. Select the exercise, choose a training day and adjust sets, reps and rest. Tap **Gym 100** again to include your previous 76 exercises and any custom entries. [View the desktop filter](tests/results/gym.png) or [see an exercise on a phone](tests/results/gym-phone.png).
+On Windows, double-click **Open Forma.cmd** for desktop-only use. Open **Sports → Exercise library → Gym 100**. Search the 100 additions by English or Arabic name. Try **Bulgarian split squat** to find the exercise in the library. Select the exercise, choose a training day and adjust sets, reps and rest. Tap **Gym 100** again to include your previous 76 exercises and any custom entries. [View the desktop filter](tests/results/gym.png) or [see an exercise on a phone](tests/results/gym-phone.png).
 
 The selection draws on [StrengthLog’s workout statistics](https://www.strengthlog.com/most-popular-exercises/), [Strength Level’s exercise directory](https://strengthlevel.com/strength-standards) and [GymStreak's training data](https://www.gymstreak.com/research/how-lifters-train). The 100 additions complement the earlier library across muscle groups and equipment. Display order follows muscle group. Popularity varies by dataset.
 
@@ -53,7 +53,7 @@ Choose **Sync now**. Wait for **Synced at** and enable **Auto-sync**. The app co
 
 ## 4. Run the phone and iPad app
 
-The **mobile** folder contains a React Native and TypeScript project for Expo SDK 58. Use an SDK 58-compatible Expo Go on each device. The package includes exported Android and iOS JavaScript bundles. Installing a standalone app would require a separate native build and signing.
+The **mobile** folder contains a React Native and TypeScript project for Expo SDK 58. Use an SDK 58-compatible Expo Go on each device. The portable release includes exported Android and iOS JavaScript bundles. Installing a standalone app would require a separate native build and signing.
 
 Open a **second** terminal in **Forma-Home**. Run these commands. Internet access is needed for the first dependency install and to obtain Expo Go. The planner syncs directly over your LAN.
 

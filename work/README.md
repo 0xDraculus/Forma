@@ -1,10 +1,12 @@
-# Use Forma offline
+# Forma · Offline web planner
 
-Open **Forma.html** in a modern browser. The page includes the app, font, icons and exercise illustrations. You can use all five planners without a network connection.
+Download [Forma.html](../outputs/Forma.html) and open the file in a modern browser. The page includes the app, font, icons and exercise illustrations. You can use all five planners without a network connection.
 
 ## Keep your records
 
 The first launch creates example records based on your local date. Choose **Settings & Data Vault → Storage → Start fresh** before entering personal records if you want an empty planner. The exercise library stays available. Resetting the planner replaces all records.
+
+For the expanded exercise library and optional device pairing, see the [Forma Home guide](plus/README.md).
 
 Use the same browser profile and file location each time. Browser storage belongs to that location and profile. Browsers can handle local file storage differently. Moving the file, switching profiles, using private browsing or clearing site data can make your records unavailable. Export a backup before making changes. A temporary session discards records when the page reloads or closes.
 
@@ -69,6 +71,6 @@ node verify.mjs
 - `src/Artwork.tsx` contains the custom inline illustrations.
 - `src/main.tsx` composes the overview, navigation and section views.
 - `src/styles.css`, `overview.css` and `planners.css` define the visual system.
-- Keep PRODUCT.md, DESIGN.md and the surface brief in .impeccable/surfaces with the source.
+- [Product notes](PRODUCT.md) and [design notes](DESIGN.md) describe the planner and its interface.
 
 The sample plans demonstrate the interface. Set exercise targets and health goals to your own preferences.
