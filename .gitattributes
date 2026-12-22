@@ -1,0 +1,6 @@
+* -text
+*.png binary
+*.zip binary
+*.apk binary
+*.exe binary
+*.deb binary

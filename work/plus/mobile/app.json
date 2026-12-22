@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Forma",
+    "slug": "forma-home",
+    "version": "1.0.0",
+    "scheme": "formahome",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "updates": {
+      "enabled": false
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "local.forma.companion",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Forma connects to your home computer to sync the records you choose to share.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true,
+          "NSExceptionDomains": {
+            "127.0.0.1": {
+              "NSExceptionAllowsInsecureHTTPLoads": true
+            },
+            "10.0.0.0/8": {
+              "NSExceptionAllowsInsecureHTTPLoads": true
+            },
+            "172.16.0.0/12": {
+              "NSExceptionAllowsInsecureHTTPLoads": true
+            },
+            "192.168.0.0/16": {
+              "NSExceptionAllowsInsecureHTTPLoads": true
+            }
+          }
+        }
+      }
+    },
+    "android": {
+      "package": "local.forma.companion",
+      "permissions": ["android.permission.INTERNET", "android.permission.ACCESS_LOCAL_NETWORK"],
+      "allowBackup": false
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true,
+            "targetSdkVersion": 37
+          }
+        }
+      ]
+    ],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

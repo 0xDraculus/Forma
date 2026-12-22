@@ -1,0 +1,375 @@
+.split,
+.sportsGrid,
+.healthGrid,
+.groups {
+  display: grid;
+  align-items: start;
+  gap: var(--gap);
+}
+.split {
+  grid-template-columns: minmax(345px, 1fr) 2fr;
+}
+.sportsGrid {
+  grid-template-columns: 1.15fr 1fr;
+}
+.healthGrid,
+.groups {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.groups > section:only-child {
+  grid-column: 1/-1;
+}
+.healthGrid .water {
+  max-width: 450px;
+  margin: 15px auto 0;
+  gap: 25px;
+}
+.healthGrid .mealPanel {
+  grid-row: span 2;
+}
+.mealPanel .summaryRow {
+  margin-top: -10px;
+}
+.weekStrip {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 9px;
+}
+.weekStrip button,
+.exerciseCard,
+.allProjects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: var(--glass);
+  border-radius: 20px;
+}
+.weekStrip button {
+  font-size: 1.15rem;
+}
+.weekStrip button[aria-pressed='true'] small {
+  color: inherit;
+}
+.inlineTask input[name='time'] {
+  width: 142px;
+  flex: none;
+}
+.groups .timeline {
+  margin-top: 15px;
+}
+.groups .taskRow {
+  gap: 14px;
+}
+.groups .taskRow .taskTitle {
+  padding: 16px 0;
+}
+.projectSelect.selected,
+.allProjects[aria-pressed='true'] {
+  background: var(--glass);
+}
+.projectSelect,
+.allProjects {
+  padding: 0 13px;
+  border-radius: 17px;
+}
+.projectSelect .summaryRow {
+  min-height: 82px;
+}
+.allProjects {
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 45px;
+  background: none;
+  color: var(--muted);
+  margin: 22px 0 6px;
+}
+.radar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--accent);
+}
+.radar b {
+  font-size: 1.65rem;
+}
+.item {
+  padding: 19px 0;
+  border-top: 1px solid var(--line);
+}
+.item > .row {
+  gap: 13px;
+}
+.item .detail {
+  margin: 18px 0 0 44px;
+  background: var(--glass);
+  padding: 17px;
+  border-radius: 19px;
+}
+.item .icon svg {
+  transition: transform 0.18s;
+}
+.item .rotate {
+  transform: rotate(180deg);
+}
+.search {
+  position: relative;
+}
+.search svg {
+  position: absolute;
+  left: 17px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+}
+.search input {
+  padding-left: 46px;
+  border-radius: 24px;
+}
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  gap: 8px;
+}
+.filters select {
+  font-size: 0.817rem;
+  min-height: 40px;
+  padding: 8px 10px;
+}
+.catalog {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-height: 720px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
+}
+.exerciseCard {
+  align-items: flex-start;
+  text-align: left;
+  position: relative;
+  gap: 5px;
+  padding: 14px;
+  background: radial-gradient(ellipse 80% 60% at 50% 36%, #2eb39222, transparent), #ffffff05;
+}
+.exerciseCard > .lucide {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  color: var(--accent);
+}
+.exerciseCard .motionArt,
+.dialogBody .stack > .motionArt {
+  height: 108px;
+  width: 100%;
+  align-self: center;
+  filter: drop-shadow(0 2px 10px #36dfc524);
+}
+.exerciseCard strong {
+  font-size: 0.925rem;
+}
+.exerciseCard small {
+  font-size: 0.735rem;
+}
+.planner {
+  overflow: hidden;
+}
+.planner .hero {
+  margin-top: -18px;
+  margin-bottom: 23px;
+  min-height: 247px;
+}
+.planner .anatomy {
+  height: 270px;
+  right: -8%;
+  width: 65%;
+}
+.planner .hero > .motionArt {
+  right: 0;
+  width: 48%;
+}
+.recovery {
+  display: block;
+  margin: 0 0 24px;
+  color: var(--accent);
+  font-size: 0.855rem;
+}
+.entry {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.entry,
+.taskRow,
+[draggable='true'] {
+  user-select: none;
+}
+.entry > svg:first-child {
+  color: var(--quiet);
+  cursor: grab;
+}
+.entry > .motionArt,
+.workSet .motionArt {
+  width: 68px;
+  height: 56px;
+}
+.entry .icon {
+  width: 32px;
+  height: 32px;
+}
+.workSet {
+  margin: 15px 0;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.workSet .row {
+  gap: 6px;
+}
+.workSet .wrap {
+  gap: 17px;
+  color: var(--muted);
+}
+.activeWorkout .timer {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #161e29;
+  padding: 10px 0;
+}
+.timer .ring {
+  font-size: 1rem;
+}
+@media (hover: hover) {
+  .exerciseCard:hover,
+  .radar:hover,
+  .allProjects:hover {
+    background-color: #ffffff0e;
+    border-color: #ffffff4a;
+  }
+  .exerciseCard:hover {
+    transform: translateY(-2px);
+  }
+}
+@media (max-width: 1050px) {
+  .split {
+    grid-template-columns: 315px 1fr;
+  }
+  .sportsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .catalog {
+    gap: 8px;
+  }
+  .exerciseCard {
+    padding: 9px;
+  }
+  .entry.row,
+  .item > .row {
+    gap: 6px;
+  }
+  .entry > .motionArt {
+    width: 49px;
+  }
+  .filters select {
+    padding: 6px;
+  }
+}
+@media (max-width: 885px) {
+  .split,
+  .sportsGrid,
+  .healthGrid,
+  .groups {
+    grid-template-columns: 1fr;
+  }
+  .catalog {
+    max-height: none;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    overflow: visible;
+  }
+  .healthGrid .water {
+    gap: 15px;
+  }
+}
+@media (max-width: 600px) {
+  .catalog {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0;
+  }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .filters select {
+    flex: 1 1 100px;
+  }
+  .exerciseCard .motionArt {
+    height: 90px;
+  }
+  .planner .anatomy {
+    height: 236px;
+    right: -14%;
+  }
+  .entry > svg:first-child,
+  .entry .motionArt {
+    display: none;
+  }
+  .entry .icon {
+    width: 34px;
+    height: 34px;
+  }
+  .groups .taskRow {
+    gap: 6px;
+  }
+  .weekStrip {
+    gap: 4px;
+  }
+  .weekStrip button {
+    border-radius: 13px;
+    gap: 2px;
+    padding: 8px 0;
+    font-size: 0.95rem;
+  }
+  .weekStrip button small {
+    font-size: 0.67rem;
+  }
+  .inlineTask.row {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .inlineTask input[name='time'] {
+    flex: 1;
+  }
+  .item .detail {
+    margin: 12px 0 0;
+  }
+  .item > .row {
+    flex-wrap: wrap;
+  }
+  .item .grow {
+    flex-basis: 50%;
+  }
+  .item .due {
+    order: 5;
+    margin-left: 38px;
+  }
+  .item small {
+    gap: 6px;
+  }
+  .item .grow small {
+    font-size: 0.78rem;
+  }
+  .groups .seg button {
+    padding-inline: 6px;
+  }
+  .projectSelect {
+    padding-inline: 6px;
+  }
+  .projectSelect .summaryRow {
+    gap: 9px;
+  }
+}

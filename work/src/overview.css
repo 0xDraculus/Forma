@@ -1,0 +1,498 @@
+.overview {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr 1fr;
+  gap: var(--gap);
+  grid-template-rows: minmax(315px, auto) minmax(293px, auto);
+}
+.overview > .panel {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.dailyPanel {
+  grid-row: span 2;
+}
+.overview .dailyPanel {
+  background:
+    radial-gradient(95% 56% at 22% 0%, #ffb6690e, transparent),
+    linear-gradient(142deg, #ffffff0f, #ffffff09);
+}
+.progress.row {
+  margin: 20px 0 9px;
+  font-size: 0.79rem;
+  color: var(--muted);
+  gap: 15px;
+}
+.track {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 10px;
+  height: 5px;
+  background: #ffffff17;
+}
+.track i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  border-radius: 8px;
+  transform-origin: left;
+  transition: transform 0.3s ease-out;
+}
+.timeline {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.taskRow {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  position: relative;
+  flex: 1;
+  min-height: 72px;
+}
+.taskRow time {
+  font-size: 0.825rem;
+  color: #c3c7d1;
+  text-align: right;
+  min-width: 65px;
+  font-weight: 560;
+  letter-spacing: -0.01em;
+}
+.taskRow .tick {
+  align-self: stretch;
+  position: relative;
+}
+.taskRow:not(:last-child) .tick:after,
+.timeline > div:not(:last-child) > .taskRow .tick:after {
+  content: '';
+  height: calc(100% - 32px);
+  position: absolute;
+  left: 50%;
+  top: calc(50% + 16px);
+  border-left: 1px solid #ffffff21;
+}
+.taskTitle {
+  flex: 1;
+  padding: 11px 0;
+}
+.taskTitle strong {
+  font-weight: 655;
+  font-size: 1rem;
+}
+.taskTitle small {
+  gap: 6px;
+  font-size: 0.79rem;
+  color: var(--quiet);
+  flex-wrap: wrap;
+}
+.taskTitle .dot {
+  width: 3px;
+  height: 3px;
+  margin: 0 2px;
+}
+.taskRow.checked .taskTitle strong {
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+  color: #a0a6b0;
+}
+.checked .flag,
+.checked time {
+  opacity: 0.7;
+}
+.taskRow .flag {
+  padding: 10px 1px 10px 6px;
+}
+.dailyPanel .dashed {
+  margin-top: 15px;
+}
+.more {
+  font-size: 0.79rem;
+  text-align: center;
+  color: var(--accent);
+}
+.overview .workoutPanel,
+.panel.planner {
+  background:
+    radial-gradient(ellipse 93% 112% at 99% 42%, #0d8b7238, transparent 79%),
+    linear-gradient(125deg, #d8fff312, #c7fbff07);
+}
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-height: 225px;
+}
+.heroContent {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  pointer-events: none;
+  margin-top: 20px;
+}
+.heroContent > * {
+  pointer-events: auto;
+}
+.dayTag {
+  display: inline-flex;
+  color: var(--accent);
+  background: #48ffce18;
+  border-radius: 30px;
+  font-size: 0.77rem;
+  font-weight: 700;
+  padding: 4px 12px;
+}
+.hero h3 {
+  font-size: 1.85rem;
+  font-weight: 740;
+  letter-spacing: -0.035em;
+  margin: 9px 0 5px;
+  max-width: 60%;
+}
+.hero p {
+  color: #bdccce;
+  font-size: 0.865rem;
+  max-width: 66%;
+  line-height: 1.5;
+}
+.hero .heroInfo {
+  gap: 6px;
+  font-weight: 530;
+  font-size: 0.815rem;
+  margin-top: 14px;
+  color: #d3dddd;
+}
+.heroInfo .dot {
+  width: 3px;
+  height: 3px;
+  opacity: 0.7;
+  margin: 0 3px;
+}
+.hero .primary,
+.hero .chip {
+  margin-top: 23px;
+}
+.hero .primary {
+  padding: 0 20px;
+  gap: 10px;
+}
+.anatomy,
+.hero > .motionArt,
+.restMoon {
+  position: absolute;
+  pointer-events: none;
+  right: calc(-1 * var(--pad) - 8%);
+  width: 71%;
+  top: 48%;
+  transform: translateY(-50%);
+  mask-image:
+    linear-gradient(0deg, transparent 2%, black 39%),
+    linear-gradient(90deg, transparent 3%, black 36%);
+  mask-composite: intersect;
+}
+.hero > .motionArt,
+.restMoon {
+  right: calc(-1 * var(--pad));
+  color: var(--mint);
+  width: 55%;
+}
+.restMoon {
+  width: 37%;
+  height: auto;
+  right: 3%;
+  stroke-width: 1;
+}
+.overview .healthPanel,
+.healthGrid .healthPanel {
+  background:
+    radial-gradient(100% 95% at 0% 36%, #1ba2c61a, transparent),
+    linear-gradient(140deg, #ecffff0e, #e9faff08);
+}
+.water {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex: 1;
+  padding: 10px 0 16px;
+}
+.waterGlass {
+  width: 39%;
+  max-height: 155px;
+  overflow: visible;
+  flex: 0 1 auto;
+  filter: drop-shadow(0 8px 14px #0ba8d629);
+}
+.water .stack {
+  flex: 1;
+  gap: 14px;
+}
+.waterLabel {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 630;
+  color: #cfdae5;
+}
+.amount {
+  display: block;
+  color: #b9c7d7;
+  font-size: 0.875rem;
+  margin-top: 2px;
+  white-space: nowrap;
+  font-weight: 550;
+}
+.amount b {
+  color: var(--fg);
+  font-size: 1.8rem;
+  letter-spacing: -0.035em;
+  font-weight: 730;
+}
+.water .row {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.water .chip {
+  background: #4ccff41a;
+  border-color: #62e7fa36;
+  color: #8decf8;
+  letter-spacing: -0.02em;
+  font-size: 0.81rem;
+  gap: 3px;
+  padding: 0 11px;
+  min-height: 34px;
+}
+.water .chip svg {
+  width: 14px;
+  stroke-width: 2.5;
+}
+.water .chip:hover {
+  background-color: #1c707f80;
+}
+.liquid {
+  transition: transform 0.65s cubic-bezier(0.25, 1.3, 0.4, 1);
+}
+.vitals {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.vitals > a,
+.vitals > button {
+  flex: 1;
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  align-items: center;
+  gap: 5px 7px;
+  text-align: left;
+}
+.vitals > * + * {
+  border-left: 1px solid var(--line);
+}
+.vitals strong {
+  font-size: 0.96rem;
+  font-weight: 710;
+}
+.vitals small {
+  grid-column: 1/-1;
+  text-align: center;
+  font-size: 0.785rem;
+}
+.vitals svg {
+  color: #c2a4ff;
+}
+.vitals button svg {
+  color: #ffbe83;
+}
+.vitals a:last-child svg {
+  color: #69efc8;
+}
+.summaryList {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin: 9px 0 -10px;
+}
+.summaryList > .summaryRow {
+  flex: 1;
+}
+.projectPanel .summaryRow .tick {
+  margin-left: -5px;
+  margin-right: -4px;
+}
+.projectPanel small .dot {
+  width: 7px;
+  height: 7px;
+}
+.projectPanel .summaryRow small {
+  gap: 7px;
+}
+@media (min-width: 1420px) and (min-height: 900px) {
+  .overview {
+    grid-template-rows: minmax(334px, auto) minmax(314px, auto);
+  }
+  .waterGlass {
+    max-height: 166px;
+  }
+  .summaryList {
+    margin-top: 15px;
+  }
+  .heroContent {
+    margin-top: 28px;
+  }
+}
+@media (max-width: 1250px) {
+  .overview {
+    grid-template-columns: 1.08fr 1fr 1fr;
+  }
+  .overview .taskRow {
+    gap: 7px;
+  }
+  .overview .taskTitle strong,
+  .summaryList strong {
+    font-size: 0.93rem;
+  }
+  .water .chip {
+    padding-inline: 8px;
+    font-size: 0.77rem;
+  }
+  .water .row {
+    gap: 5px;
+  }
+  .overview .summaryRow {
+    gap: 10px;
+  }
+  .overview .hero p {
+    max-width: 64%;
+  }
+  .overview .heroInfo {
+    font-size: 0.765rem;
+  }
+}
+@media (min-width: 1051px) and (max-width: 1160px) {
+  .overview > .panel {
+    --pad: 18px;
+  }
+  .overview .summaryRow strong,
+  .overview .taskTitle strong {
+    font-size: 0.88rem;
+  }
+  .overview .summaryRow .due {
+    font-size: 0.7rem;
+    padding-inline: 8px;
+  }
+  .overview .waterGlass {
+    width: 34%;
+  }
+  .overview .anatomy {
+    right: -13%;
+    width: 68%;
+    top: 42%;
+  }
+  .taskRow time {
+    font-size: 0.75rem;
+    min-width: 57px;
+  }
+  .overview .taskRow {
+    gap: 5px;
+  }
+}
+@media (max-width: 1050px) {
+  .overview {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: minmax(320px, auto) minmax(310px, auto) minmax(286px, auto);
+  }
+  .overview .taskRow {
+    gap: 11px;
+  }
+}
+@media (min-width: 701px) and (max-width: 800px) {
+  .overview > .panel {
+    --pad: 17px;
+  }
+  .overview .taskRow {
+    gap: 5px;
+  }
+  .taskRow time {
+    min-width: 56px;
+    font-size: 0.74rem;
+  }
+  .overview .waterGlass {
+    width: 35%;
+  }
+}
+@media (max-width: 700px) {
+  .overview {
+    display: flex;
+    flex-direction: column;
+  }
+  .overview .taskRow {
+    min-height: 65px;
+    gap: 10px;
+  }
+  .overview .taskRow time {
+    font-size: 0.77rem;
+    min-width: 58px;
+  }
+  .overview .timeline .taskTitle small {
+    margin-top: 4px;
+  }
+  .taskRow .flag {
+    padding-left: 3px;
+  }
+  .overview .dailyPanel .progress {
+    margin: 15px 0 7px;
+  }
+  .overview .dailyPanel .dashed {
+    margin-top: 10px;
+  }
+  .hero h3 {
+    font-size: 1.65rem;
+  }
+  .anatomy {
+    max-height: 285px;
+  }
+  .overview .waterGlass {
+    max-height: 149px;
+  }
+  .summaryList > .summaryRow {
+    min-height: 75px;
+  }
+  .hero .primary {
+    margin-top: 20px;
+  }
+}
+@media (max-width: 390px) {
+  .water .chip {
+    font-size: 0.74rem;
+    padding-inline: 6px;
+  }
+  .waterGlass {
+    width: 34%;
+  }
+  .amount b {
+    font-size: 1.5rem;
+  }
+  .overview .taskRow,
+  .taskRow {
+    gap: 4px;
+  }
+  .taskRow time {
+    min-width: 57px;
+    font-size: 0.75rem;
+  }
+  .summaryList .summaryRow {
+    gap: 9px;
+  }
+  .summaryList .due {
+    padding-inline: 8px;
+  }
+  .anatomy {
+    top: 40%;
+  }
+  .hero p {
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8">
+<title>Forma · ربط الآيفون</title><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icon180.png">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}
+body{margin:0;padding:clamp(20px,6vw,84px) 20px;background:radial-gradient(800px 640px at 84% -14%,#123032,transparent),linear-gradient(150deg,#090e16 45%,#14142b);min-height:100vh;color:#f5f8fe;font:17px/1.8 'Segoe UI',Tahoma,sans-serif}
+main{width:min(920px,100%);margin:auto}
+header{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:700;direction:ltr;justify-content:flex-end}
+header img{width:46px;border-radius:14px}
+h1{font-size:clamp(29px,5vw,40px);line-height:1.3;margin:32px 0 12px}
+p{color:#c2cdd9;margin:0 0 16px}strong{color:#eff4ff}
+section{border:1px solid #bff8ff29;background:linear-gradient(150deg,#9deee411,#bbb0ff09);border-radius:29px;padding:clamp(18px,4vw,34px);margin-top:26px;display:grid;gap:36px;grid-template-columns:1fr minmax(258px,34%);align-items:center}
+aside{background:#060e16aa;border-radius:24px;min-height:305px;border:1px solid #def8ff22;text-align:center;display:grid;place-items:center;padding:20px;color:#9fb5c7}
+svg{display:block;width:100%;max-width:240px;height:auto;border-radius:12px}
+#url{display:block;color:#80f4d0;direction:ltr;font:15px/1.5 Consolas,monospace;user-select:all;overflow-wrap:anywhere;margin-top:12px}
+#code{width:100%}button,select{font:inherit;border-radius:15px;min-height:48px;padding:8px 16px;width:100%;cursor:pointer}
+select{border:1px solid #bcecea44;background:#0a1019;color:#e1eef9;direction:ltr;margin:6px 0 14px}
+button{font-weight:700;border:1px solid transparent;background:#68f3ce;color:#09231e}
+button:disabled{cursor:default;opacity:.5}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c3aaff;outline-offset:4px}
+#share.active{background:#ffb8aa14;color:#ffbba7;border-color:#eb98714d}
+#status{color:#67eaca;font-size:15px;display:block;margin:14px 0}
+small{display:block;font-size:15px;line-height:1.7;color:#afbbcc}
+#quit{background:transparent;color:#bfcadb;font-size:15px;width:auto;border-color:#bbccd528}
+footer{display:flex;align-items:start;gap:22px;justify-content:space-between;margin-top:22px}
+summary{cursor:pointer;color:#9ae4d7}details{max-width:75%;font-size:16px}details p{margin-top:10px}
+[hidden]{display:none!important}@media(max-width:730px){section{grid-template-columns:1fr;gap:18px}aside{min-height:120px}footer{flex-wrap:wrap}details{max-width:100%}}
+</style></head>
+<body><main>
+<header><span>Forma Home</span><img src="/icon180.png" alt=""></header>
+<h1>افتح Forma على الآيفون</h1>
+<p>وصّل الآيفون والكمبيوتر بشبكة البيت نفسها. اختر عنوان الكمبيوتر، ثم افتح الكاميرا على الآيفون وامسح الرمز.</p>
+<section><div>
+<label for="addr">شبكة الكمبيوتر</label><select id="addr"></select>
+<button id="share" disabled>إظهار رمز QR</button>
+<output id="status" role="status"></output>
+<small>بعد فتح الرابط في <bdi>Safari</bdi>، اضغط <strong>مشاركة ← إضافة إلى الشاشة الرئيسية</strong>، ثم افتح أيقونة Forma قبل تسجيل أي بيانات.</small>
+</div>
+<aside><div id="code" hidden><div id="qr"></div><span id="url"></span></div><span id="empty">سيظهر رمز QR هنا</span></aside></section>
+<p style="margin-top:20px;font-size:16px">خلّ الكمبيوتر شغّال أثناء استخدام نسخة سفاري. فتح التطبيق من جديد والمزامنة يحتاجان تشغيل هذا البرنامج على نفس عنوان الشبكة.</p>
+<footer><details><summary>شلون أزامن بياناتي مع الكمبيوتر؟</summary>
+<p>افتح برنامج <bdi>Forma Home</bdi> على الكمبيوتر، ثم اختر <bdi>Settings &amp; Data Vault → Home network → Enable home sync</bdi> بنفس عنوان الشبكة المختار أعلاه. في إعدادات الآيفون، أدخل رمز الاقتران الظاهر على الكمبيوتر واضغط <bdi>Sync now</bdi>. المنفذ الخاص بالمزامنة هو <bdi>43821</bdi>.</p>
+<small>الرمز المربّع يحتوي على رابط التطبيق فقط. استخدم شبكة منزلية موثوقة، لأن تحميل الصفحة يتم عبر HTTP محلي. إذا تغيّر عنوان الكمبيوتر أعد مسح الرمز وأعد المزامنة. احفظ نسخة احتياطية قبل تغيير الشبكة.</small></details><button id="quit">إغلاق البرنامج</button></footer>
+</main><script src="/panel.js"></script></body></html>
